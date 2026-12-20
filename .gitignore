@@ -1,0 +1,22 @@
+# bí mật / dữ liệu tài khoản
+data/
+cookies/
+output/
+profiles/
+.token
+**/.token
+chrome-mcp-bridge-v3/extension/config.json
+*.log
+.claude/
+
+# môi trường, cache, nhị phân lớn
+venv/
+.venv/
+**/.venv/
+__pycache__/
+*.pyc
+fingerprint-chromium-main/
+fingerprintjs/
+proton_vpn_unpacked/
+chrome-mcp-bridge-v3/.profile/
+chrome-mcp-bridge-v3/*.zip

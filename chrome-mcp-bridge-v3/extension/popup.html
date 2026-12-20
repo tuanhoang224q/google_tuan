@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Local MCP Bridge</title>
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+<h1>Local MCP Bridge</h1>
+<p>Chỉ kết nối tab bạn có quyền kiểm thử. MCP được đọc DOM, điền form, click, cuộn, điều hướng cùng origin và chụp vùng hiển thị; không tự submit.</p>
+<label for="port">Cổng bridge (localhost)</label>
+<input id="port" type="number" min="1024" max="65535" value="8765">
+<label for="token">Token từ MCP server</label>
+<input id="token" type="password" autocomplete="off" placeholder="Ít nhất 32 ký tự">
+<button id="connect">Kết nối tab hiện tại</button>
+<button id="disconnect" class="secondary">Ngắt kết nối</button>
+<output id="status" role="status">Đang kiểm tra…</output>
+<script src="popup.js"></script>
+</body>
+</html>

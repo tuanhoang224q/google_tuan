@@ -1,0 +1,9 @@
+:root{color-scheme:light dark;font:14px/1.45 system-ui}
+body{width:310px;padding:16px;margin:0}
+h1{font-size:18px;margin:0 0 8px}
+p{opacity:.75;font-size:12px;margin:0 0 16px}
+label{display:block;font-weight:600;margin:10px 0 4px}
+input,button{box-sizing:border-box;width:100%;padding:9px;border-radius:7px;border:1px solid #777;font:inherit}
+button{cursor:pointer;margin-top:10px;background:#17633b;color:white;border:0;font-weight:600}
+button.secondary{background:transparent;border:1px solid #777;color:inherit}
+output{display:block;margin-top:12px;overflow-wrap:anywhere;font-size:12px}

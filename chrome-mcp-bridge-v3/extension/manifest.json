@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Local MCP Form Bridge",
+  "version": "3.61228.21638",
+  "description": "Read and interact with one explicitly authorized test tab through a local MCP bridge.",
+  "minimum_chrome_version": "116",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "alarms"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Local MCP Form Bridge"
+  },
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "web_accessible_resources": []
+}
